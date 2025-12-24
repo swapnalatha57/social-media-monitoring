@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Police Emergency Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚨 Police Emergency Monitoring Dashboard</h1>
+    <p>Social Media Based Emergency Alert System</p>
+</header>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h2>Total Alerts</h2>
+        <p class="count">73 / 100</p>
+    </div>
+
+    <div class="card">
+        <h2>Severity Levels</h2>
+        <ul>
+            <li class="high">🔴 High: Rape, Child Abuse, Murder</li>
+            <li class="medium">🟠 Medium: Harassment, Domestic Violence</li>
+            <li class="low">🟡 Low: Threats, Suspicious Activity</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Recent Emergency Alerts</h2>
+        <table>
+            <tr>
+                <th>Keyword</th>
+                <th>Severity</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Child Abuse</td>
+                <td>High</td>
+                <td class="high">Immediate Action</td>
+            </tr>
+            <tr>
+                <td>Women Abuse</td>
+                <td>High</td>
+                <td class="high">Police Alerted</td>
+            </tr>
+            <tr>
+                <td>Threat</td>
+                <td>Low</td>
+                <td class="low">Monitoring</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Emergency Trend</h2>
+        <canvas id="trendChart"></canvas>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+<div class="map">
+  <iframe 
+    src="https://www.google.com/maps?q=17.3850,78.4867&z=13&output=embed"
+    width="100%" 
+    height="100%" 
+    style="border:0; border-radius:15px;" 
+    allowfullscreen="">
+  </iframe>
+</div>
+
+</body>
+</html>
